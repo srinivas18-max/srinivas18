@@ -27,6 +27,7 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
+  <a href="https://github.com/srinivas18-max/telcom_customer_churn_analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srinivas18-max&repo=telcom_customer_churn_analysis&theme=radical&show_owner=true" alt="telcom_customer_churn_analysis" /></a>
   <a href="https://github.com/srinivas18-max/ipl-data-analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srinivas18-max&repo=ipl-data-analysis&theme=radical&show_owner=true" alt="ipl-data-analysis" /></a>
   <a href="https://github.com/srinivas18-max/Superstore_sales_analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srinivas18-max&repo=Superstore_sales_analysis&theme=radical&show_owner=true" alt="Superstore_sales_analysis" /></a>
   <a href="https://github.com/srinivas18-max/Technology-M-A-transaction-research"><img src="https://github-readme-stats.vercel.app/api/pin/?username=srinivas18-max&repo=Technology-M-A-transaction-research&theme=radical&show_owner=true" alt="Technology-M-A-transaction-research" /></a>
